@@ -136,3 +136,6 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Large prebuilt binaries in the embedded AI Assistant package (exceed GitHub 100MB limit)
+Packages/com.unity.ai.assistant/RelayApp~/

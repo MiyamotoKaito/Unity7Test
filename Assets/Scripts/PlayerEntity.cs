@@ -4,6 +4,7 @@ namespace Player;
 
 public class PlayerEntity : MonoBehaviour
 {
+    // 定数に埋め込み文字
     const string PLAYERMONEY = $"Player Money: {{0}}";
     private Money _money;
     private void Awake()
